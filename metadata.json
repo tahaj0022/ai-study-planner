@@ -1,0 +1,6 @@
+{
+  "name": "AI Study Planner",
+  "description": "An interactive study planner and progress tracker that automatically designs personalized timetables using exam urgency, subject difficulty, and available study hours.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
